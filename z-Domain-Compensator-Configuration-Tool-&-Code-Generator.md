@@ -1,4 +1,4 @@
-## z-Domain Feedback Loop Configuration Module
+## z-Domain Feedback Loop Configuration Module Overview
 In the current version the essential functions of the z-domain configuration block of the Digital Control Library SDK is allowing the graphical design of z-Domain compensation filters from the 1st to the 6th order (1P1Z to 6P6Z), the generation of customized/tailored digital SMPS controller code libraries with standardized API, taking away the need to manually write DSP-specific source code. Analysis results on timing, number accuracy and resolution and support of alternative fixed- and floating point number scaling options help to tune and optimize the final SMPS controller firmware for specific needs.
 
 ![DCLD z-Domain Configuration Window](https://github.com/areiter128/DCLD/blob/master/user_guide/WikiDot%20Contents/zDLD-main.JPG)
