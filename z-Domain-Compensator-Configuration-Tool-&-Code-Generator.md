@@ -8,3 +8,26 @@ For simplified use during code development, the z-Domain configuration window an
 
 (Please refer to the [PDF User Guide](https://github.com/areiter128/DCLD/blob/master/user_guide/181026d_dcld_beta_user_guide.pdf) for details)
 
+### Core Features:
+* **Supports z-Domain Compensation Filters from 1st to 6th Order**
+* **Fixed-Point and Floating-Point DSP Library Support**
+* **Graphic Loop Adjustment**
+* **Built-In Number Resolution Analysis and Optimization**
+* **Graphic Execution Timing Analysis**
+* **ANSI C/DSP Assembly Code Generation**
+
+### Special Features:
+* **Data export using menu Tools => Copy To Clipboard**  
+Export of s-Domain and z-Domain Transfer Function (Bode Plot Data) copies the bode plot data table into the clipboard as tab-separated text table with column headers. This data can directly be pasted into e.g. MS Excel. The data table is set to 1601 points by default ranging from 1Hz to 1MHz.  
+
+    **Please Note:**  
+    In this version the frequency range cannot be changed. A more flexible data export configuration is in preparation.
+
+* **Coefficient Declaration**  
+This is practically the content of the C-source file and therefore pretty much obsolete. You could as well just select the generated code from the C-Source window and copy it from there.
+
+* **Coefficient Table**  
+All coefficients are exported a block covering floating point, scaled floating point, fixed point, hex, int and binary number format and the rounding error. This is more for documentation than for any other reasonable use case.
+
+* **Config File Location**  
+Copies the file location of the op-code file for the assembly code generation. This is the script used to build the assembly library. Unfortunately, the C-code is not script based yet. Any larger modification affecting names or data structure elements would result in necessary changes to the DCLD code, which is not feasible. In future versions beyond v1.0 both (assembly and C) will be fully script based to allow anyone to add and modify supported controllers without needs to change to the main program. Nevertheless, should you decide to tweak the assembly code (e.g. comments, etc.) you can do so by editing this file.
