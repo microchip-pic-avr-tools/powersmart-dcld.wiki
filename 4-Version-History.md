@@ -1,3 +1,7 @@
+### v0.9.0.60 (07/12/19)
+bugfix update
+* Bugfix: fixes conflicts with the application certificate causing the setup program to fail. No changes have been made to the DCLD application itself.
+
 ### v0.9.0.58 (04/17/19)
 feature update
 * Feature: Feedback input offset is now supported by enabling the "Bi-directional Feedback" option on the 'Controller" tab. This will add lines to the assembly library subtracting a user defined value from the most recent input value.
