@@ -1,3 +1,11 @@
+### v0.9.0.70	(10/20/19)
+feature update
+
+* Feature: Input signal offset compensation now fully supports controlled feedback inversion, allowing the design of bi-directional controllers which can seamlessly switch between quadrants.
+		
+* Feature: Settings, which have been used to generate code files, are now stored in a history list located below the Bode plot. Users can use this list to reload previously used settings by doubleclick, SHIFT+ENTER hot key or a mouse context menu. Users can also label and rename or delete entries in this list.
+
+
 ### v0.9.0.64	(10/19/19)
 feature update
 * Feature: the previously introduced input offset compensation showed some short comings when the input voltage was unexpectedly lower than the given offset value. The new implementation now supports true bi-directional feedbacks by reliably generating seamless error signals in the positive and negative range. If a zero-line cut-off is required, this would have to be done in user code prior to calling the control library code.
