@@ -1,3 +1,16 @@
+### v0.9.0.75	(11/11/19)	
+feature update
+
+- Feature: Added three Data Provider Sources to the control loop data structure. These Data Providers are pointers to external data buffers (e.g. global variables) where users can decide to push internal run-time data to. Users can select to push these values:
+
+    * most recent control input value (from source)
+    * most recent control error and
+    * most recent control output. 
+
+If the most recent data input (from source) is selected, data is also pushed when the control loop is disabled.
+
+- Internal Upgrade: C-Code generation is now fully based on an external code generator script, which allow users to modify the generated C-Code when desired. 
+
 ### v0.9.0.72	(11/07/19)
 feature update
 
@@ -7,14 +20,12 @@ This option has been added for dsPIC33CH and dsPIC33CK devices where an ADC buff
 * Feature: Added {Second ADC Trigger} Option**
 In a multi-loop system control modes such as average current mode control, an outer loop (e.g. voltage loop) generates reference values for the inner loop (e.g. current loop). The duty cycle, frequency or phase-shift adjustment, however, is computed by the inner loop only. Any ADC trigger placement which needs to be aligned and synchronized with the switching waveform can therefore only be set once the inner control loop execution has been completed. As outer and inner loop may require two independent ADC trigger locations within one switching cycle, an option for placing a second ADC trigger has been added. The two available triggers ADC_Trigger_A and ADC_Trigger_B are equal and can be used as desired. When no second ADC trigger is required and the option is disabled, ADC_Trigger_B will be ignored by the control loop.
 
-
 ### v0.9.0.70	(10/20/19)
 feature update
 
 * Feature: Input signal offset compensation now fully supports controlled feedback inversion, allowing the design of bi-directional controllers which can seamlessly switch between quadrants.
 		
 * Feature: Settings, which have been used to generate code files, are now stored in a history list located below the Bode plot. Users can use this list to reload previously used settings by doubleclick, SHIFT+ENTER hot key or a mouse context menu. Users can also label and rename or delete entries in this list.
-
 
 ### v0.9.0.64	(10/19/19)
 feature update
