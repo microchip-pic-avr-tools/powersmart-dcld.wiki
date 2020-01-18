@@ -1,3 +1,19 @@
+### v0.9.1.80	(01/16/20)	
+feature update
+
+- Feature: Added support for cascaded code modules
+allows to cascade (daisy-chain) functions. With this feature multi-loop systems can be established as code execution chain which are the called by a single function call. 
+
+- Feature: Added Alternate Source And Alternate Target Pointers
+this feature improves the support of bi-directional converters by configuring the feedback loop for alternative data paths. Two new control bits are introduced allowing to switch between different sources and targets on the fly.
+
+- Improvements:
+    * Code Generator Option Catalog Cleanup
+    * In-App Help File Access
+    * Overall Performance Improvements
+    * Added new user guide, revision E
+
+
 ### v0.9.0.75	(11/11/19)	
 feature update
 
